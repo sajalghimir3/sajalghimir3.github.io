@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sajal Ghimire — Software Engineer</title>
+<meta name="description" content="Software engineer in Kathmandu, Nepal. Selected work and notes on building web applications, business tools and AI assistants.">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#faf9f5;--ink:#22231f;--muted:#585953;--line:#d7d6ce;--red:#bf4527}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Arial,sans-serif;letter-spacing:-.015em}
+main,header,footer{width:min(86%,1120px);margin:auto}
+header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between}
+header{padding:30px 0;font-size:15px}
+nav{gap:clamp(20px,3vw,42px)}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover h3{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:5px}
+.logo{font:bold 29px Georgia,serif;letter-spacing:-2px}
+em{color:var(--red);font-style:normal}
+.hero{position:relative;padding:clamp(80px,9vw,132px) 0 clamp(96px,11vw,154px);isolation:isolate}
+canvas{position:absolute;z-index:-1;width:49%;right:-3%;top:50%;transform:translateY(-50%);aspect-ratio:1.45}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal clamp(60px,7.55vw,100px)/1.08 'Times New Roman',serif;letter-spacing:-.058em}
+h1{margin:0 0 22px}
+.intro{max-width:min(47%,495px);font-size:clamp(18px,1.55vw,21px);line-height:1.55;color:#484943}
+.links{display:flex;gap:30px;margin-top:31px;font-size:16px}
+.links a,article a{border-bottom:1px solid;padding-bottom:2px}
+.links span{margin-left:4px}
+section{scroll-margin-top:40px;margin-bottom:110px}
+h2{font-size:clamp(36px,3.4vw,46px);letter-spacing:-.045em;margin-bottom:30px}
+details,footer{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.row{gap:26px;padding:27px 0}
+small,footer{font-size:14px;color:var(--muted)}
+.row small:first-child{font:italic 17px Georgia,serif;width:26px}
+h3{flex:1;font-size:clamp(20px,1.9vw,26px);font-weight:500;letter-spacing:-.035em;line-height:1.3}
+.row:after{content:'+';font:normal 25px Arial;width:18px;text-align:center}
+[open] .row:after{content:'−'}
+article{margin:0 0 36px 52px;max-width:650px;color:var(--muted)}
+p+p{margin-top:16px}
+#about{display:grid;grid-template-columns:1fr 2fr;gap:25px}
+#about article{margin:0;font-size:19px}
+#contact{margin-bottom:80px}
+#contact h2{margin-bottom:15px}
+#contact p{max-width:540px;color:var(--muted)}
+footer{padding:24px 0 38px}
+@media(max-width:760px){
+header{font-size:14px;padding:22px 0}
+.hero{padding:58px 0 54px;display:flex;flex-direction:column}
+h1{font-size:clamp(43px,13.3vw,78px);margin-bottom:16px}
+.intro{max-width:490px}
+canvas{position:static;transform:none;width:min(100%,400px);align-self:center;margin-top:30px;order:1}
+section{margin-bottom:74px}
+.row{gap:12px;padding:22px 0}
+.row small:last-child{display:none}
+article{margin-left:0;font-size:16px}
+#about{display:block}
+#about article{font-size:17px}
+h2{margin-bottom:22px}
+nav{gap:17px}
+.links{margin-top:24px}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top" aria-label="Sajal Ghimire, home">SG<em>.</em></a>
+<nav><a href="#work">Work</a><a href="#notes">Notes</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<div class="hero">
+<h1>Sajal Ghimire<em>.</em></h1>
+<p class="intro">I’m a software engineer based in Kathmandu, Nepal. I build web applications, from rewards platforms to AI assistants.</p>
+<div class="links"><a href="#contact">Get in touch <span><svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16"><path transform="rotate(90 8 8)" d="M3 13L13 3M3 3H13V13" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a><a href="https://github.com/sajalghimir3">GitHub <span><svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16"><path transform="rotate(0 8 8)" d="M3 13L13 3M3 3H13V13" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a></div>
+<canvas width="1450" height="1000" aria-hidden="true"></canvas>
+</div>
+<section id="work">
+<h2>Selected work</h2>
+<details>
+<summary><div class="row"><small>01</small><h3>A conversational guide to rewards</h3><small>Applied AI</small></div></summary>
+<article>
+<p>“Which quizzes can I take today?” sounds like a simple question. On an incentive platform, the answer depends on who’s asking, which campaigns are running and what that person qualifies for.</p>
+<p>I built an assistant that uses OpenAI to identify what someone is asking. For questions about the platform, it draws on existing documentation. For personal questions, it selects a predefined query and retrieves the relevant records.</p>
+<p>That split lets people ask in their own words while the application stays responsible for deciding what they can see.</p>
+</article></details>
+<details>
+<summary><div class="row"><small>02</small><h3>Quizzes, incentives and bonus periods</h3><small>Web application</small></div></summary>
+<article>
+<p>I worked on a rewards platform where people could earn points by completing quizzes. Campaign managers could also run temporary promotions that multiplied those points.</p>
+<p>Consider a quiz worth 50 points during a double-points weekend. Someone who opens it on Sunday and finishes on Monday could reasonably expect 100 points. Which event counts?</p>
+<p>That’s the kind of question I like to settle with the people running a campaign. The answer needs to be clear both in the calculation and in the instructions a participant reads.</p>
+</article></details>
+</section>
+<section id="notes">
+<h2>Engineering notes</h2>
+<details><summary><div class="row"><small>01</small><h3>When a click happens before anyone reads the email</h3></div></summary>
+<article><p>A few minutes after a campaign went out, we saw a surprising number of unsubscribes. We tried sending test messages to the same inbox with different tracking settings. In our tests, links on the email provider’s shared domain registered automatic clicks. Links on a branded domain didn’t.</p>
+<p>One possible explanation was a mail security scanner inspecting links on delivery. The timing was a clue, but our test couldn’t identify who or what made each request.</p>
+<p>My takeaway for reporting is to keep “the server received a request” separate from “a person made a choice.” Those can look identical in a click report.</p></article></details>
+<details><summary><div class="row"><small>02</small><h3>Who sends the POST when you sign in with SSO?</h3></div></summary>
+<article><p>In a common SAML sign-in flow, you finish logging in on your company’s identity provider and land back in the application. It’s easy to picture the two servers handing off your login directly.</p>
+<p>There’s a brief stop in between. The identity provider returns an HTML page containing a form. A hidden field called <code>SAMLResponse</code> carries the sign-in response. A script submits the form, and your browser makes the POST to the application.</p>
+<p>The application verifies the response before creating a session. To see the handoff, open the Network tab in your browser, enable Preserve log and watch the document requests during sign-in. Keep the form contents private.</p></article></details>
+</section>
+<section id="about"><h2>About me</h2><article>
+<p>I’m Sajal, a software engineer in Kathmandu. I enjoy working on the parts of a product where a small detail can change the whole experience, like which rewards someone sees when they sign in.</p>
+<p>Outside of work, I grow chrysanthemums and spend a fair amount of time trying to photograph them.</p></article></section>
+<section id="contact"><h2>Get in touch<em>.</em></h2>
+<p>I’m open to freelance projects. Tell me what you’re building and where you could use a hand.</p>
+<div class="links"><a href="mailto:nospamsajal@gmail.com">nospamsajal@gmail.com <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16"><path transform="rotate(0 8 8)" d="M3 13L13 3M3 3H13V13" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div></section>
+</main>
+<footer><span>© Sajal Ghimire</span><a href="#top">Back to top <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16"><path transform="rotate(-45 8 8)" d="M3 13L13 3M3 3H13V13" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+<script>
+// A small landscape print, drawn once at a fixed resolution.
+const ctx = document.querySelector('canvas').getContext('2d');
+ctx.scale(2.5,2.5);
+let seed=72;
+function random(){
+  seed = (Math.imul(seed,1664525)+1013904223)>>>0;
+  return seed/4294967296;
+}
+ctx.fillStyle='#cf5131';
+ctx.beginPath();
+ctx.arc(360,129,65,0,Math.PI*2);
+ctx.fill();
+function ridge(points,roughness,ink){
+  const heights=[];
+  function segment(x,a,end,b,noise){
+    if(end-x<=1){heights[x]=a;return}
+    const mid=Math.floor((x+end)/2);
+    const y=(a+b)/2+(random()-.5)*noise;
+    segment(x,a,mid,y,noise*.63);
+    segment(mid,y,end,b,noise*.63);
+  }
+  for(let i=2;i<points.length;i+=2)
+    segment(...points.slice(i-2,i+2),roughness);
+  ctx.fillStyle='#faf9f5';
+  for(let x=0;x<580;x++)ctx.fillRect(x,heights[x],1.2,400);
+  ctx.fillStyle='#252820';
+  for(let x=0;x<580;x++){
+    const slope=(heights[Math.min(579,x+8)]-heights[Math.max(0,x-8)])/16;
+    for(let y=heights[x];y<390;y+=.68){
+      const depth=y-heights[x];
+      const density=ink*Math.exp(-depth/68)*(1+Math.min(.8,Math.max(-.89,slope)));
+      if(random()<density)ctx.fillRect(x+random(),y,.85,.85);
+    }
+  }
+}
+ridge([0,251,65,219,100,225,153,168,175,182,242,113,271,148,289,138,350,206,400,170,420,180,454,149,560,230,580,213],29,.52);
+ridge([0,210,80,242,135,220,217,257,258,226,289,235,336,209,375,241,472,189,580,239],23,.62);
+ridge([0,230,82,249,179,263,281,296,379,265,450,227,514,241,580,203],15,.94);
+ridge([0,260,92,270,168,293,248,312,315,323,452,292,580,269],10,1.15);
+ctx.globalCompositeOperation='destination-in';
+for(const [x,y] of [[580,0],[0,400]]){
+  const fade=ctx.createLinearGradient(0,0,x,y);
+  fade.addColorStop(0,'transparent');
+  fade.addColorStop(.15,'black');
+  fade.addColorStop(y ? .77 : .85,'black');
+  fade.addColorStop(1,'transparent');
+  ctx.fillStyle=fade;
+  ctx.fillRect(0,0,580,400);
+}
+</script>
+</body>
+</html>
