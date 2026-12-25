@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One app, many organisations — Sajal Ghimire</title>
+<meta name="description" content="How two gardening clubs can share an application and keep separate membership lists.">
+<link rel="icon" href="mum.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+<a class="name" href="index.html"><img src="mum.webp" alt="">Sajal Ghimire</a>
+<button aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg width="26" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 2h26M0 9h26M0 16h26"/></svg></button>
+<nav id="nav"><a href="index.html#work">Work</a><a href="index.html#notes">Notes</a><a href="index.html#garden">Garden</a><a class="ext" href="mailto:sajalghimir3@gmail.com">Email</a></nav>
+</header>
+<main>
+<article><a href="index.html#notes">Engineering notes</a><h1>One app, many organisations</h1>
+<p>Imagine I keep the membership list for a gardening club in Kathmandu. A friend in Pokhara wants to use the same app. Do I need to install another copy?</p>
+<p>One option is to let both clubs use the same installation. Each club gets its own space, called a tenant. The interesting part comes when I join both clubs.</p>
+<h2>One person, two roles</h2>
+<p>In Kathmandu, I’m the secretary. In Pokhara, I’m an ordinary member. If the app stores “secretary” next to my name, it has lost an important detail. Secretary of which club?</p>
+<p>I’d keep three things together in a membership record — the person, the club and the role. Now I can be secretary in one place and a member in another, with a single login.</p>
+<h2>The export button</h2>
+<p>Suppose only secretaries can export a member list. When I click Export, the server checks my membership in the selected club and limits the resulting list to that club. A background job preparing the download needs the same club context.</p>
+<p>Here’s the test I’d write first. Give both clubs a member named Anita. Export the Kathmandu list and check that it includes the right Anita exactly once. Then switch me to Pokhara and check that I can’t export at all.</p>
+<p>That small example gives me two distinct questions to ask of each feature. Which records belong here? What am I allowed to do with them?</p><p><a href="index.html#notes">Back to all notes</a></p></article>
+</main>
+<footer><a href="mailto:sajalghimir3@gmail.com">sajalghimir3@gmail.com</a><a href="#top">Back to top</a></footer>
+<script>
+const menu=document.querySelector('button');
+const closeMenu=()=>menu.setAttribute('aria-expanded','false');
+menu.onclick=()=>menu.setAttribute('aria-expanded',String(menu.getAttribute('aria-expanded')!=='true'));
+document.querySelector('nav').onclick=closeMenu;
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus()}
+});
+</script>
+</body>
+</html>

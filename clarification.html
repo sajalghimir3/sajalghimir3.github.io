@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When an AI assistant needs to ask twice — Sajal Ghimire</title>
+<meta name="description" content="How to make a calendar assistant ask a useful follow-up question.">
+<link rel="icon" href="mum.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+<a class="name" href="index.html"><img src="mum.webp" alt="">Sajal Ghimire</a>
+<button aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg width="26" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 2h26M0 9h26M0 16h26"/></svg></button>
+<nav id="nav"><a href="index.html#work">Work</a><a href="index.html#notes">Notes</a><a href="index.html#garden">Garden</a><a class="ext" href="mailto:sajalghimir3@gmail.com">Email</a></nav>
+</header>
+<main>
+<article><a href="index.html#notes">Engineering notes</a><h1>When an AI assistant needs to ask twice</h1>
+<p>“Move my meeting with Sam to Friday.”</p>
+<p>My calendar has a design review with Sam Rai on Tuesday and a coffee with Sam Shah on Wednesday. Both meetings are an hour long. Both could fit on Friday.</p>
+<p>An assistant could ask me to provide the full name, date, time and meeting title. It already has enough information to ask a much shorter question.</p>
+<h2>Give me the two choices</h2>
+<p>“Do you mean Tuesday’s design review with Sam Rai or Wednesday’s coffee with Sam Shah?”</p>
+<p>Now I can say “the coffee”. The assistant should be able to use those two words because it remembers the two events it just offered. The calendar can keep track of the actual event identifiers behind those choices.</p>
+<h2>Keep the rest of my request</h2>
+<p>It’s easy to spend so much effort resolving “Sam” that we forget “Friday”. I’d keep the requested day alongside the two candidates, so the next step is to check the selected event’s time on Friday.</p>
+<p>If the slot is free, the assistant can show me the proposed change and ask before sending an update to Sam. If the slot is taken, it can offer available times. Either way, I shouldn’t have to type my original sentence again.</p>
+<p>My favourite test for this interaction is to reply “neither”. A useful assistant should let me correct its assumptions just as easily as it lets me pick an option.</p><p><a href="index.html#notes">Back to all notes</a></p></article>
+</main>
+<footer><a href="mailto:sajalghimir3@gmail.com">sajalghimir3@gmail.com</a><a href="#top">Back to top</a></footer>
+<script>
+const menu=document.querySelector('button');
+const closeMenu=()=>menu.setAttribute('aria-expanded','false');
+menu.onclick=()=>menu.setAttribute('aria-expanded',String(menu.getAttribute('aria-expanded')!=='true'));
+document.querySelector('nav').onclick=closeMenu;
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus()}
+});
+</script>
+</body>
+</html>
